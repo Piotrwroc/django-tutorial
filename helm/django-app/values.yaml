@@ -1,7 +1,7 @@
 replicaCount: 1
 
 image:
-  repository: ghcr.io/piotrwroc/django-app
+  repository: ghcr.io/piotrwroc/django-tutorial
   tag: latest
   pullPolicy: Always
 
