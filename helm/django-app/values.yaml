@@ -14,8 +14,8 @@ ingress:
 
 env:
   DEBUG: "False"
-  ALLOWED_HOSTS: "127.0.0.1,localhost,django.local"
+  ALLOWED_HOSTS: "127.0.0.1,localhost,django.local, 172.29.48.1"
 
 secrets:
   secretKey: "tajny-klucz"
-  databaseUrl: "postgres://postgres:@localhost:5432/django_db"
+  databaseUrl: "postgres://postgres:@172.29.48.1:5432/django_db"
