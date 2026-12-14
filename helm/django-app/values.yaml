@@ -19,4 +19,3 @@ env:
 secrets:
   secretKey: "tajny-klucz"
   databaseUrl: "postgres://postgres:@localhost:5432/django_db"
-
